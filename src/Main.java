@@ -4,14 +4,10 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Задание №1");
         int clientOs = 0;
-        switch (clientOs) {
-            case 0:
-                System.out.println("Установите версию приложения для iOS по ссылке.");
-                break;
-            case 1:
-                System.out.println("Установите версию приложения для Android по ссылке.");
-                break;
-            default:
+        if (clientOs == 0) {
+            System.out.println("Установите версию приложения для iOS по ссылке.");
+        } else {
+            System.out.println("Установите версию приложения для Android по ссылке.");
         }
         System.out.println("Задание №2");
         int myDeviseYear = 2020;
@@ -27,13 +23,14 @@ public class Main {
             System.out.println("Установите версию приложения для Android по ссылке.");
         }
         System.out.println("Задача № 3");
-        int year = 1800;
-        if (year % 4 == 0) {
-            if (year % 100 == 0 && year % 400 != 0) {
-                System.out.println(year + " год - не является високосным.");
-            } else {
-                System.out.println(year + " год - является високосным.");
-            }
+        int year = 1983;
+        if (year < 1584) {
+            System.out.println("Високосный год пока ещё не открыли.");
+        } else if (year % 100 == 0 && year % 400 != 0) {
+            System.out.println(year + " год - не является високосным.");
+
+        } else if (year % 4 == 0) {
+            System.out.println(year + " год - является високосным.");
         } else {
             System.out.println(year + " год - не является високосным.");
         }
@@ -49,45 +46,31 @@ public class Main {
             System.out.println("Доставки нет");
         }
         System.out.println("Задача №5");
-        int monthNumber = 12;
+        int monthNumber = 4;
         switch (monthNumber) {
             case 1:
-                System.out.println("Январь. Зима!");
-                break;
             case 2:
-                System.out.println("Февраль. Зима!");
+            case 12:
+                System.out.println("Месяц " + monthNumber + " Зима!");
                 break;
             case 3:
-                System.out.println("Марток одевай семь порток. Весна!");
-                break;
             case 4:
-                System.out.println("Апрель. Весна же!");
-                break;
             case 5:
-                System.out.println("Май. Все на шашлыки. Весна!");
+                System.out.println("Месяц " + monthNumber + " Весна!");
                 break;
+
             case 6:
-                System.out.println("Июнь. У нас время мошки. Если не знаете что это такое, милости просим))");
-                System.out.println("Лето!");
-                break;
             case 7:
-                System.out.println("Июль. Лето!");
-                break;
             case 8:
-                System.out.println("Август. Лето!");
+
+                System.out.println("Месяц " + monthNumber + " Лето!");
                 break;
             case 9:
-                System.out.println("Сентябрь. Осень!");
-                break;
             case 10:
-                System.out.println("Октябрь. Осень!");
-                break;
             case 11:
-                System.out.println("Ноябрь. Чорная пятница. Осень!");
-                break;
-            case 12:
-                System.out.println("Декабрь. Зима!");
-                break;
+                System.out.println("Месяц " + monthNumber + " Осень!");
+
+
             default:
         }
         System.out.println("Задача №6");
